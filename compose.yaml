@@ -1,0 +1,12 @@
+services:
+  viraloom:
+    build: .
+    env_file: .env
+    volumes:
+      - ./src:/app/src
+      - ./inputs:/app/inputs
+      - ./output:/app/output
+      - rembg_cache:/cache/rembg
+
+volumes:
+  rembg_cache:

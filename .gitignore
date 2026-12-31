@@ -1,4 +1,13 @@
+# Secrets
 .env
+.env.*
+!.env.example
+
+# Python
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Media inputs & generated outputs
+inputs/
+output/
